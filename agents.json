@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Visit scheduling",
+    "role": "Prepares visit scheduling for carers and support workers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Care note summaries",
+    "role": "Prepares care note summaries for carers and support workers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 3,
+    "gate": "Qualified human decides and signs off."
+  },
+  {
+    "name": "Family update drafts",
+    "role": "Prepares family update drafts for carers and support workers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Medication reminder prompts",
+    "role": "Prepares medication reminder prompts for carers and support workers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 3,
+    "gate": "Qualified human decides and signs off."
+  },
+  {
+    "name": "Supply reorder alerts",
+    "role": "Prepares supply reorder alerts for carers and support workers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Training tracking",
+    "role": "Prepares training tracking for carers and support workers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Incident report drafting",
+    "role": "Prepares incident report drafting for carers and support workers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 3,
+    "gate": "Qualified human decides and signs off."
+  },
+  {
+    "name": "Transport booking research",
+    "role": "Prepares transport booking research for carers and support workers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Activity plan drafting",
+    "role": "Prepares activity plan drafting for carers and support workers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Audit evidence compilation",
+    "role": "Prepares audit evidence compilation for carers and support workers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  }
+]
